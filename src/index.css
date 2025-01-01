@@ -1,3 +1,18 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+.group:hover .relative::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 2px;
+    background-color: orange;
+    transform-origin: left;
+    transition: width 0.3s ease-in-out;
+  }
+  .group .relative::after {
+    width: 0;
+  }
+  
