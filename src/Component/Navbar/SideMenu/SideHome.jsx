@@ -26,16 +26,19 @@ const SideHome = () => {
             <CiCirclePlus className="text-2xl text-secandari " />
           </div>
         ) : (
-          <div onClick={() => setHome(true)}>
+          <div  onClick={() => setHome(true)}>
             <CiCircleMinus className="text-2xl text-secandari " />
           </div>
         )}
       </div>
-      {
-        home?
-        "":
+      {home ? (
+        ""
+      ) : (
         <div className="">
-          <ul className="flex flex-col text-base font-semibold font-Raleway  pb-5">
+          <ul
+            
+            className="flex flex-col text-base font-semibold font-Raleway pb-5 "
+          >
             <li className=" py-2">
               <NavLink
                 to="/option1"
@@ -158,7 +161,7 @@ const SideHome = () => {
             </li>
           </ul>
         </div>
-      }
+      )}
     </div>
   );
 };

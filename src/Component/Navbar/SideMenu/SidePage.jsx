@@ -10,9 +10,9 @@ const SidePage = () => {
   };
   return (
     <div className="">
-      <div className="flex items-center  gap-28 pb-3">
+      <div className="flex items-center  gap-[124px] pb-3">
         <NavLink
-          to="/"
+          to="page"
           className={({ isActive }) =>
             `hover:text-secandari relative after:content-[''] after:absolute after:w-0 after:h-[1.5px] after:bg-secandari after:bottom-0 after:left-0 hover:after:w-full after:transition-width after:duration-100 text-xl font-medium font-Raleway ${
               isActive ? "text-secandari" : ""

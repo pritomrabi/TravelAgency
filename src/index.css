@@ -9,7 +9,16 @@
     background: #c5daf6 ;
   }
   ::-webkit-scrollbar-thumb{
-    background: #2e744b;
+    background: #3FD0D4;
     border-radius: 5px;
     border: 20px solid transparent;
   }
+section{
+  overflow:hidden ;
+}
+.slick-active{
+  color: red;
+}
+.slick-track{
+  display: none;
+}
