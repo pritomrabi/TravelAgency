@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 
 const Home = () => {
   return (
-    <div className="relative group w-full ">
+    <div className="relative group w-full cursor-pointer">
       <NavLink
         to="/"
         className={({ isActive }) =>
