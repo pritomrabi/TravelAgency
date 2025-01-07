@@ -10,8 +10,6 @@ export default {
       colors: {
         primary: "#212121",
         secandari: "#3FD0D4",
-        brand: "#32375C",
-        navegrey: "#244255",
       },
       fontFamily: {
         Popins: ["Poppins", "sans-serif"],

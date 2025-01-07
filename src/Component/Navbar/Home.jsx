@@ -13,7 +13,7 @@ const Home = () => {
       >
         Home
       </NavLink>
-      <div className="absolute -left-10 hidden w-56 bg-[#fff] shadow-sm group-hover:block">
+      <div className="absolute -left-10 hidden w-56 bg-[#fff] shadow-sm group-hover:block cursor-pointer">
         <ul className="flex flex-col text-sm font-semibold font-Raleway px-7 pt-10 pb-5">
           <li className=" py-2">
             <NavLink
