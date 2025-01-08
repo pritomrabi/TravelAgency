@@ -23,7 +23,7 @@ const Navbar = () => {
   };
   // 3
   return (
-    <nav className="bg-[#fff] text-[#212121] py-4 shadow">
+    <nav className="bg-[#fff] text-[#212121] py-4 shadow fixed w-full">
       <div className="container mx-auto font-Popins ">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
@@ -81,12 +81,12 @@ const Navbar = () => {
                       className="hover:text-secandari transition-all duration-500"
                     />
                   ) : (
-                    <div className="absolute w-full top-0 left-0 bg-[rgba(0,0,0,0.1)] flex transition-all duration-500 ">
+                    <div className="absolute w-full top-0 left-0 bg-[rgba(0,0,0,0.1)] flex transition-all duration-500 h-screen">
                       <div
                         onClick={() => setCross(true)}
                         className="md:w-[50%] sm:w-[40%] w-[5%]"
                       ></div>
-                      <div className="relative bg-white md:w-[50%] sm:w-[60%] w-[95%] h-screen shadow-md px-1 sm:px-4 md:px-8 py-4 ">
+                      <div className="fixed right-0  bg-white md:w-[50%] sm:w-[60%] w-[95%] h-screen shadow-md px-1 sm:px-4 md:px-8 py-4 ">
                         <p
                           onClick={() => setCross(true)}
                           className=" absolute -left-5 border-[4px] text-white bg-secandari duration-100 p-2 w-fit rounded-full drop-shadow-sm"
