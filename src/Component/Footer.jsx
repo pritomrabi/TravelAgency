@@ -63,7 +63,7 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          <div className="w-[20%]">
+          <div className="w-[15%]">
             <h3 className="font-semibold font-serif text-2xl text-[#ffff] pb-10">
               Quick Links
             </h3>
@@ -98,7 +98,7 @@ const Footer = () => {
               </Link>
             </ul>
           </div>
-          <div className="w-[20%]">
+          <div className="w-[25%]">
             <h3 className="font-semibold font-serif text-2xl text-[#ffff] pb-10">
               Quick Links
             </h3>
@@ -107,8 +107,12 @@ const Footer = () => {
                 <BiSolidPhoneCall />
               </p>
               <div className="">
-                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200"><Link>+ 01 23 433656</Link></p>
-                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200"><Link>+ 01 23 433656</Link></p>
+                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200">
+                  <Link>+ 01 23 433656</Link>
+                </p>
+                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200">
+                  <Link>+ 01 23 433656</Link>
+                </p>
               </div>
             </div>
             <div className=" gap-5 flex items-center py-5">
@@ -116,9 +120,12 @@ const Footer = () => {
                 <IoMailOpen />
               </p>
               <div className="">
-                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200"><Link>pritomrabidas@gmail.com</Link></p>
-                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200"><Link>pritom@gmail.com</Link></p>
-                
+                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200">
+                  <Link>pritomrabidas@gmail.com</Link>
+                </p>
+                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200">
+                  <Link>pritom@gmail.com</Link>
+                </p>
               </div>
             </div>
             <div className=" gap-5 flex items-center">
@@ -126,8 +133,79 @@ const Footer = () => {
                 <CiLocationOn />
               </p>
               <div className="">
-                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200"><Link>Dhaka , Bangladesh</Link></p>
+                <p className="font-Montserrat font-normal text-[#ffffffc1] hover:text-[#5ee9eed3] duration-200">
+                  <Link>Dhaka , Bangladesh</Link>
+                </p>
               </div>
+            </div>
+          </div>
+          <div className="w-1/4">
+            <h3 className="font-semibold font-serif text-2xl text-[#ffff] pb-10">
+              Instagram Post
+            </h3>
+            <div className="flex gap-2">
+              <Link className="relative w-24 h-24 group">
+                <img
+                  src="Footer-1.jpg"
+                  alt="Footer"
+                  className="w-24 h-24 rounded-md"
+                />
+                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
+                  <BsInstagram className="font-normal text-base text-white" />
+                </div>
+              </Link>
+              <Link className="relative w-24 h-24 group">
+                <img
+                  src="Footer-2.jpg"
+                  alt="Footer"
+                  className="w-24 h-24 rounded-md"
+                />
+                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
+                  <BsInstagram className="font-normal text-base text-white" />
+                </div>
+              </Link>
+              <Link className="relative w-24 h-24 group">
+                <img
+                  src="Footer-3.jpg"
+                  alt="Footer"
+                  className="w-24 h-24 rounded-md"
+                />
+                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
+                  <BsInstagram className="font-normal text-base text-white" />
+                </div>
+              </Link>
+            </div>
+            <div className="flex gap-2 pt-2">
+              <Link className="relative w-24 h-24 group">
+                <img
+                  src="Footer-4.jpg"
+                  alt="Footer"
+                  className="w-24 h-24 rounded-md"
+                />
+                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
+                  <BsInstagram className="font-normal text-base text-white" />
+                </div>
+              </Link>
+              <Link className="relative w-24 h-24 group">
+                <img
+                  src="Footer-5.jpg"
+                  alt="Footer"
+                  className="w-24 h-24 rounded-md"
+                />
+                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
+                  <BsInstagram className="font-normal text-base text-white" />
+                </div>
+              </Link>
+              <Link className="relative w-24 h-24 group">
+                <img
+                  src="Footer-6.jpg"
+                  alt="Footer"
+                  className="w-24 h-24 rounded-md"
+                />
+                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
+                  <BsInstagram className="font-normal text-base text-white" />
+                </div>
+              </Link>
             </div>
           </div>
         </div>
