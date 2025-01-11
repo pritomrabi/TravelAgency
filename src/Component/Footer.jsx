@@ -13,29 +13,29 @@ import { CiLocationOn } from "react-icons/ci";
 const Footer = () => {
   return (
     <footer className="bg-[#113e53] pt-20">
-      <div className="container mx-auto">
-        <div className="w-full pb-10 flex gap-20 border-b border-white">
-          <div className="w-[40%] ">
-            <h2 className="font-semibold text-4xl text-white font-Montserrat capitalize">
+      <div className="container mx-auto px-2">
+        <div className="w-full pb-10 2xl:flex xl:flex lg:flex md:block gap-20 border-b border-white ">
+          <div className=" 2xl:w-[40%] xl:w-[40%] lg:w-[40%] md:w-full sm:w-full w-full md:pb-5 sm:pb-5 pb-5">
+            <h2 className="font-semibold 2xl:text-4xl xl:text-4xl lg:text-3xl md:text-3xl sm:text-3xl text-2xl text-white font-Montserrat capitalize">
               get updated the latest newsletter
             </h2>
           </div>
-          <div className="gap-10 flex">
+          <div className="gap-10 2xl:flex xl:flex lg:flex md:flex sm:flex block items-center">
             <input
               type="text"
               placeholder="Enter Your Email"
-              className="outline-none bg-[#113e53] border-[1.5px] pl-5 pr-16 py-3 w-80 rounded-3xl text-sm text-white font-Popins"
+              className="outline-none bg-[#113e53] border-[1.5px] 2xl:pl-5 xl:pl-5 lg:pl-4 md:pl-4 sm:pl-4 pl-4 2xl:pr-16 xl:pr-16 lg:pr-14 md:pr-12 sm:pr-12 pr-12 py-7 2xl:w-80 xl:w-80 lg:w-72 md:w-64 sm:w-64 w-60 2xl:rounded-3xl xl:rounded-3xl lg:rounded-2xl md:rounded-xl sm:rounded-xl rounded-xl text-sm text-white font-Popins h-fit"
             />
-            <div className="flex gap-3 justify-center items-center list-none text-xl text-white font-Raleway border border-secandari bg-secandari px-7 rounded-xl cursor-pointer">
+            <Link className="flex 2xl:gap-3 xl:gap-3 lg:gap-2 md:gap-2 sm:gap-2 gap-2 justify-center items-center list-none 2xl:text-xl xl:text-xl lg:text-base text-white font-Raleway border border-secandari bg-secandari px-7 py-5 mt-5 rounded-xl cursor-pointer w-fit">
               <li>Subscribe Now</li>
               <li>
                 <LiaTelegramPlane />
               </li>
-            </div>
+            </Link>
           </div>
         </div>
-        <div className="w-full py-10 flex gap-10">
-          <div className="w-1/4">
+        <div className="w-full py-10 2xl:grid-cols-4 xl:grid-cols-4 lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-2 grid-cols-1 grid  gap-10">
+          <div className="">
             <div className="">
               <h1 className="2xl:text-3xl xl:text-3xl lg:text-3xl md:text-3xl sm:text-2xl text-xl font-bold text-orange-600">
                 TravelAgency
@@ -63,7 +63,7 @@ const Footer = () => {
               </ul>
             </div>
           </div>
-          <div className="w-[15%]">
+          <div className="">
             <h3 className="font-semibold font-serif text-2xl text-[#ffff] pb-10">
               Quick Links
             </h3>
@@ -98,7 +98,7 @@ const Footer = () => {
               </Link>
             </ul>
           </div>
-          <div className="w-[25%]">
+          <div className="">
             <h3 className="font-semibold font-serif text-2xl text-[#ffff] pb-10">
               Quick Links
             </h3>
@@ -139,73 +139,53 @@ const Footer = () => {
               </div>
             </div>
           </div>
-          <div className="w-1/4">
+          <div className="">
             <h3 className="font-semibold font-serif text-2xl text-[#ffff] pb-10">
               Instagram Post
             </h3>
             <div className="flex gap-2">
-              <Link className="relative w-24 h-24 group">
-                <img
-                  src="Footer-1.jpg"
-                  alt="Footer"
-                  className="w-24 h-24 rounded-md"
-                />
-                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
-                  <BsInstagram className="font-normal text-base text-white" />
-                </div>
-              </Link>
-              <Link className="relative w-24 h-24 group">
-                <img
-                  src="Footer-2.jpg"
-                  alt="Footer"
-                  className="w-24 h-24 rounded-md"
-                />
-                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
-                  <BsInstagram className="font-normal text-base text-white" />
-                </div>
-              </Link>
-              <Link className="relative w-24 h-24 group">
-                <img
-                  src="Footer-3.jpg"
-                  alt="Footer"
-                  className="w-24 h-24 rounded-md"
-                />
-                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
-                  <BsInstagram className="font-normal text-base text-white" />
-                </div>
-              </Link>
+              {[
+                { src: "Footer-1.jpg", to: "footer-1" },
+                { src: "Footer-2.jpg", to: "footer-2" },
+                { src: "Footer-3.jpg", to: "footer-3" },
+              ].map((item, index) => (
+                <Link
+                  key={index}
+                  to={item.to}
+                  className="relative w-24 h-24 group"
+                >
+                  <img
+                    src={item.src}
+                    alt="Footer"
+                    className="w-24 h-24 rounded-md"
+                  />
+                  <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
+                    <BsInstagram className="font-normal text-base text-white" />
+                  </div>
+                </Link>
+              ))}
             </div>
             <div className="flex gap-2 pt-2">
-              <Link className="relative w-24 h-24 group">
-                <img
-                  src="Footer-4.jpg"
-                  alt="Footer"
-                  className="w-24 h-24 rounded-md"
-                />
-                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
-                  <BsInstagram className="font-normal text-base text-white" />
-                </div>
-              </Link>
-              <Link className="relative w-24 h-24 group">
-                <img
-                  src="Footer-5.jpg"
-                  alt="Footer"
-                  className="w-24 h-24 rounded-md"
-                />
-                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
-                  <BsInstagram className="font-normal text-base text-white" />
-                </div>
-              </Link>
-              <Link className="relative w-24 h-24 group">
-                <img
-                  src="Footer-6.jpg"
-                  alt="Footer"
-                  className="w-24 h-24 rounded-md"
-                />
-                <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
-                  <BsInstagram className="font-normal text-base text-white" />
-                </div>
-              </Link>
+              {[
+                { src: "Footer-4.jpg", to: "footer-4" },
+                { src: "Footer-5.jpg", to: "footer-5" },
+                { src: "Footer-6.jpg", to: "footer-6" },
+              ].map((item, index) => (
+                <Link
+                  key={index}
+                  to={item.to}
+                  className="relative w-24 h-24 group"
+                >
+                  <img
+                    src={item.src}
+                    alt="Footer"
+                    className="w-24 h-24 rounded-md"
+                  />
+                  <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
+                    <BsInstagram className="font-normal text-base text-white" />
+                  </div>
+                </Link>
+              ))}
             </div>
           </div>
         </div>

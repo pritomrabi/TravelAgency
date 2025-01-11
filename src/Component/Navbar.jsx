@@ -86,7 +86,7 @@ const Navbar = () => {
                         onClick={() => setCross(true)}
                         className="md:w-[50%] sm:w-[40%] w-[5%]"
                       ></div>
-                      <div className="fixed right-0  bg-white md:w-[50%] sm:w-[60%] w-[95%] h-screen shadow-md px-1 sm:px-4 md:px-8 py-4 ">
+                      <div className="fixed right-0  bg-white md:w-[50%] sm:w-[60%] w-[95%] h-screen shadow-md px-1 sm:px-4 md:px-8 py-4 z-50">
                         <p
                           onClick={() => setCross(true)}
                           className=" absolute -left-5 border-[4px] text-white bg-secandari duration-100 p-2 w-fit rounded-full drop-shadow-sm"
