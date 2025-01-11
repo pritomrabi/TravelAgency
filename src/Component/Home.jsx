@@ -1,84 +1,11 @@
+import Banner from "./Home/Banner"
 
 const Home = () => {
- 
+  return (
+    <div className="py-[95px]">
+      <Banner/>
+    </div>
+  )
+}
 
-  return <section>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-    <h3>hello</h3>
-  </section>;
-};
-
-export default Home;
+export default Home

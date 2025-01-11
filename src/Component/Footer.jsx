@@ -34,7 +34,7 @@ const Footer = () => {
             </Link>
           </div>
         </div>
-        <div className="w-full py-10 2xl:grid-cols-4 xl:grid-cols-4 lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-2 grid-cols-1 grid  gap-10">
+        <div className="w-full py-10 2xl:grid-cols-4 xl:grid-cols-4 lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-2 grid-cols-1 grid">
           <div className="">
             <div className="">
               <h1 className="2xl:text-3xl xl:text-3xl lg:text-3xl md:text-3xl sm:text-2xl text-xl font-bold text-orange-600">
