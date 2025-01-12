@@ -1,9 +1,11 @@
 import Banner from "./Home/Banner"
+import Find from "./Home/Find"
 
 const Home = () => {
   return (
-    <div className="py-[95px]">
+    <div className="pt-[95px]">
       <Banner/>
+      <Find/>
     </div>
   )
 }

@@ -17,6 +17,8 @@ export default {
         Montserrat: ["Montserrat", "sans-serif"],
         Raleway: ["Raleway", "sans-serif"],
         Opensans: ["Open Sans", "sans-serif"],
+        Montez: ["Montez", "serif"],
+        Monrope: ["Manrope", "serif"],
       },
     },
   },
