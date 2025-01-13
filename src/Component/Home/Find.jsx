@@ -11,24 +11,24 @@ const Find = () => {
     });
   });
   return (
-    <section className=" z-20 absolute -bottom-[20%] left-16 rounded-lg">
+    <section className=" z-20 absolute 2xl:-bottom-[20%] xl:-bottom-[20%] lg:-bottom-[30%] md:-bottom-[38%] sm:-bottom-[30%] -bottom-[30%] 2xl:left-16 xl:left-16 lg:left-0 md:left-[20%] sm:left-[12%] -left-[5%] rounded-lg ">
       <div
         data-aos="fade-left"
         data-aos-duration="3000"
-        className="container flex ml-28 w-fit justify-center"
+        className="container 2xl:flex xl:flex md:block lg:flex ml-28 w-fit justify-center "
       >
         <div className="bg-white flex  w-full px-5">
-          <div className="flex justify-center items-center py-5 px-5 gap-1 border-r border-[#2121214a]">
+          <div className="flex justify-center items-center 2xl:py-5 xl:py-5 lg:py-5 md:py-2 py-1 px-5 gap-1 2xl:border-r xl:border-r lg:border-r md:border-none border-none border-[#2121214a]">
             <IoIosCompass className="text-[#2121217a] text-base" />
             <input
               type="text"
               placeholder="Where to?"
-              className="outline-none p-2   text-primary text-base font-NunitoFont font-normal"
+              className="outline-none p-2 text-primary text-base font-NunitoFont font-normal"
             />
           </div>
         </div>
         <div className="bg-white flex w-full px-5">
-          <div className="flex justify-center items-center py-5 px-5 gap-1 border-r border-[#2121214a]">
+          <div className="flex justify-center items-center 2xl:py-5 xl:py-5 lg:py-5 md:py-2 py-1 px-5 gap-1 2xl:border-r xl:border-r lg:border-r md:border-none border-none border-[#2121214a]">
             <CiCalendarDate className="text-[#2121217a] text-base" />
             <div className=" text-[#2121217a]">
               <select
@@ -57,7 +57,7 @@ const Find = () => {
           </div>
         </div>
         <div className="bg-white flex w-full px-5">
-          <div className="flex justify-center items-center py-5 px-5 gap-1">
+          <div className="flex justify-center items-center 2xl:py-5 xl:py-5 lg:py-5 md:py-2 py-1 px-5 gap-1">
             <CiCalendarDate className="text-[#2121217a] text-base" />
             <div className=" text-[#2121217a]">
               <select
@@ -80,7 +80,7 @@ const Find = () => {
           </div>
         </div>
         <div className="bg-white flex  w-full ">
-          <div className="flex justify-center items-center py-5 px-10 bg-secandari">
+          <div className="flex justify-center items-center 2xl:py-5 xl:py-5 lg:py-5 md:py-2 py-1 px-10 bg-secandari w-full">
             <button className="px-6 py-2 transition font-Montserrat text-[#fff] font-medium text-xl">
               Search
             </button>
