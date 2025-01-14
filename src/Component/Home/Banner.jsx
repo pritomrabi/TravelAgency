@@ -42,17 +42,20 @@ const Banner = () => {
   };
   const slides = [
     {
-      bg: "/homeBanner1.jpg",
+      id: 1,
+      src:"homeBanner1.jpg",
       headline: "Get unforgettable pleasure with us",
       subtext: "Let's make your best trip with us",
     },
     {
-      bg: "/homeBanner2.jpg",
+      id: 2,
+      src:"homeBanner2.jpg",
       headline: "Get unforgettable pleasure with us",
       subtext: "Explore the beauty of the whole world",
     },
     {
-      bg: "/homeBanner3.jpg",
+      id: 1,
+      src:"homeBanner3.jpg",
       headline: "Get unforgettable pleasure with us",
       subtext: "Natural wonder of the world",
     },
@@ -61,10 +64,10 @@ const Banner = () => {
   return (
     <section className="z-10 relative">
       <Slider {...settings}>
-        {slides.map((slide, index) => (
+        {slides.map((slide) => (
           <div
-            key={index}
-            className={`relative bg-[url('${slide.bg}')] w-full py-20 sm:py-28 md:py-28 lg:py-32 xl:py-36 2xl:py-36 m-auto bg-no-repeat bg-cover bg-center flex`}
+            key={slide.id}
+            className={`relative bg-[url('${slide.src}')] w-full py-20 sm:py-28 md:py-28 lg:py-32 xl:py-36 2xl:py-36 m-auto bg-no-repeat bg-cover bg-center flex`}
           >
             {/* Overlay */}
             <div className="absolute inset-0 bg-[rgba(0,0,0,0.47)] bg-opacity-50 z-10"></div>

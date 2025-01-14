@@ -2,23 +2,45 @@
 @tailwind components;
 @tailwind utilities;
 
-.SideNavScroll::-webkit-scrollbar{
-    width: 11px;
-  }
-  ::-webkit-scrollbar-track{
-    background: #c5daf6 ;
-  }
-  ::-webkit-scrollbar-thumb{
-    background: #3FD0D4;
-    border-radius: 5px;
-    border: 20px solid transparent;
-  }
-section{
-  overflow:hidden ;
+.SideNavScroll::-webkit-scrollbar {
+  width: 11px;
 }
-/* .slick-active{
-  color: red;
+::-webkit-scrollbar-track {
+  background: #c5daf6;
 }
-.slick-track{
-  display: none;
-} */
+::-webkit-scrollbar-thumb {
+  background: #3fd0d4;
+  border-radius: 5px;
+  border: 20px solid transparent;
+}
+section {
+  overflow: hidden;
+}
+
+/* Wrapper for dots */
+.slick-dots {
+  display: flex !important;
+  justify-content: center;
+  gap: 6px;
+  padding-top: 50px  !important;
+}
+
+/* Individual dot */
+.slick-dots li {
+  width: 10px; 
+  height: 10px;
+  border-radius: 50%; 
+  background-color: #ddddddc2; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for dots */
+.slick-dots li:hover {
+  background-color: #bbb; /* Change color on hover */
+}
+
+/* Active dot */
+.slick-dots .slick-active {
+  background-color: #3FD0D4; /* Highlight active dot */
+}

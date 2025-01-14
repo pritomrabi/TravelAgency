@@ -3,6 +3,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { Link } from "react-router-dom";
+import Shorcode from "../Shorcode";
 const Categories = () => {
   const settings = {
     // centerMode: true,
@@ -74,20 +75,10 @@ const Categories = () => {
     <section className="center-slider py-40 bg-[#f9fcfd]">
       <div className="container 2xl:px-28 xl:px-28 lg:px-28 md:px-10 sm:px-10 px-10">
         <div>
-          <h3
-            data-aos="fade-left"
-            data-aos-duration="1000"
-            className="font-Montez font-normal 2xl:text-4xl xl:text-4xl lg:text-4xl md:text-3xl sm:text-3xl text-2xl text-primary text-center"
-          >
-            Wornderful Place For You
-          </h3>
-          <h4
-            data-aos="fade-right"
-            data-aos-duration="1000"
-            className="font-Raleway font-semiblod 2xl:text-6xl xl:text-6xl lg:text-5xl md:text-5xl sm:text-4xl text-3xl text-primary 2xl:w-[60%] xl:w-[60%] lg:w-[70%] md:w-[70%] sm:w-[60%] w-[85%] pt-5 pb-10 text-center justify-center mx-auto"
-          >
-            Tour Categories
-          </h4>
+        <Shorcode
+          heading1="Wornderful Place For You"
+          heading2="Tour Categories"
+        />
         </div>
         <Slider {...settings}>
           {slides.map((slide) => (
