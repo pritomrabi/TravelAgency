@@ -98,14 +98,14 @@ const Navbar = () => {
                             TravelAgency
                           </h1>
                         </div>
-                        <div className="py-0 overflow-y-auto h-4/6 m-7 SideNavScroll ">
+                        <div className="py-0 overflow-y-auto h-4/6 m-7 SideNavScroll text-primary">
                           <SideHome />
                           <SidePage />
                           <SideDestination />
                           <NavLink
                             to="blog"
                             className={({ isActive }) =>
-                              `hover:text-secandari relative after:content-[''] after:absolute after:w-0 after:h-[1.5px] after:bg-secandari after:-bottom-0 after:left-0 hover:after:w-full after:transition-width after:duration-100 text-xl font-medium font-Raleway  ${
+                              `hover:text-secandari duration-300 text-xl font-medium font-Raleway  ${
                                 isActive ? "text-secandari" : ""
                               }`
                             }
@@ -117,7 +117,7 @@ const Navbar = () => {
                           <NavLink
                             to="contact"
                             className={({ isActive }) =>
-                              `hover:text-secandari relative after:content-[''] after:absolute after:w-0 after:h-[1.5px] after:bg-secandari after:bottom-0 after:left-0 hover:after:w-full after:transition-width after:duration-100 text-xl font-medium font-Raleway ${
+                              `hover:text-secandari duration-300 text-xl font-medium font-Raleway ${
                                 isActive ? "text-secandari" : ""
                               }`
                             }

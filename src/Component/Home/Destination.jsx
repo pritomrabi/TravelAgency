@@ -73,7 +73,7 @@ const Destination = () => {
     <section className="py-20">
       <div className="container px-2">
         <Shorcode heading1="Top Destination" heading2="Popular Destination" />
-        <div className="w-full max-w-6xl mx-auto py-6 px-36">
+        <div className="w-full max-w-6xl mx-auto py-6 2xl:px-36 xl:px-36 lg:px-32 md:px-4 sm:px-20 px-2">
           <Slider {...settings}>
             {slides.map((slide) => (
               <div key={slide.id} className="px-4 h-[350px]">

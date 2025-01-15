@@ -14,7 +14,7 @@ const SideBlog = () => {
         <NavLink
           to="blog"
           className={({ isActive }) =>
-            `hover:text-secandari relative after:content-[''] after:absolute after:w-0 after:h-[1.5px] after:bg-secandari after:bottom-0 after:left-0 hover:after:w-full after:transition-width after:duration-100 text-xl font-medium font-Raleway ${
+            `hover:text-secandari duration-300 text-xl font-medium font-Raleway ${
               isActive ? "text-secandari" : ""
             }`
           }
