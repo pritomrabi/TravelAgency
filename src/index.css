@@ -1,7 +1,8 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
+/*--------------
+           SideScroll bar start --------*/
 .SideNavScroll::-webkit-scrollbar {
   width: 11px;
 }
@@ -13,6 +14,8 @@
   border-radius: 5px;
   border: 20px solid transparent;
 }
+/*--------------
+           SideScroll bar end --------*/
 section {
   overflow: hidden;
 }
@@ -44,3 +47,34 @@ section {
 .slick-dots .slick-active {
   background-color: #3FD0D4; /* Highlight active dot */
 }
+
+/*--------------
+     Home part arrow  end --------*/
+     .custom-prev-arrow,
+     .custom-next-arrow {
+       position: absolute;
+       top: 50%;
+       transform: translateY(-50%);
+       z-index: 10;
+       width: 40px;
+       height: 40px;
+       border-radius: 50%;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       cursor: pointer;
+     }
+     
+     .custom-prev-arrow {
+       left: -50px;
+     }
+     
+     .custom-next-arrow {
+       right: -50px;
+     }
+     
+     
+
+/* ----------------
+            Home part arrow  end -------- */
+  

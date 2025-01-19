@@ -1,14 +1,15 @@
 import { createBrowserRouter, createRoutesFromElements, Route, RouterProvider } from "react-router-dom";
 import Layout from "./Layout";
 import Home from "./Component/Home";
+import Service from "./Component/Service";
 
 function App() {
   const router = createBrowserRouter(
     createRoutesFromElements(
       // <Route>
         <Route path="/" element={< Layout/>}>
-          <Route index element={<Home/>}>
-          </Route>
+          <Route index element={<Home/>}></Route>
+          <Route path="service" element={<Service/>}></Route>
       </Route>
     )
   );

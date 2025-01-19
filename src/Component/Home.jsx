@@ -3,6 +3,7 @@ import Categories from "./Home/Categories"
 import Destination from "./Home/Destination"
 import Find from "./Home/Find"
 import Gallery from "./Home/Gallery"
+import TourGuide from "./Home/TourGuide"
 
 const Home = () => {
   return (
@@ -12,6 +13,7 @@ const Home = () => {
       <Categories/>
       <Destination/>
       <Gallery/>
+      <TourGuide/>
     </div>
   )
 }
