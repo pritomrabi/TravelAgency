@@ -9,8 +9,27 @@ import { IoChevronForwardOutline } from "react-icons/io5";
 import { BiSolidPhoneCall } from "react-icons/bi";
 import { IoMailOpen } from "react-icons/io5";
 import { CiLocationOn } from "react-icons/ci";
+import { useEffect, useState } from "react";
 
 const Footer = () => {
+  const [isVisible, setIsVisible] = useState(false);
+
+  const toggleVisibility = () => {
+    if (window.scrollY > 300) {
+      setIsVisible(true);
+    } else {
+      setIsVisible(false);
+    }
+  };
+
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  useEffect(() => {
+    window.addEventListener("scroll", toggleVisibility);
+    return () => window.removeEventListener("scroll", toggleVisibility);
+  }, []);
   return (
     <footer className="bg-[#113e53] pt-20">
       <div className="container mx-auto px-2">
@@ -189,6 +208,19 @@ const Footer = () => {
             </div>
           </div>
         </div>
+        <div className="py-5 border-t border-brand">
+          <p className="font-normal font-Popins text-basw text-brand text-center">Copyright 2025 Pritom. All Rights Reserved .</p>
+        </div>
+        <button
+          onClick={scrollToTop}
+          className={`fixed bottom-6 right-6 z-10 px-2.5 py-3 rounded-full text-secandari duration-200 text-base shadow-md transition-transform transform-gpu ${
+            isVisible ? "scale-100 bg-gray-800 duration-200" : "scale-0"
+          }`}
+          title="Go to top"
+          aria-label="Scroll to top"
+        >
+          TOP
+        </button>
       </div>
     </footer>
   );

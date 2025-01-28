@@ -4,7 +4,7 @@ import DestinationList from "./Service/DestinationList"
 const Service = () => {
   return (
     <div className="pt-[95px]">
-      <Banner/>
+      <Banner page={"Service"} ImageUrl={"service.jpg"}/>
       <DestinationList/>
     </div>
   )

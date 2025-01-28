@@ -53,7 +53,7 @@ const Navbar = () => {
                 <Tour />
                 <Blog />
                 <NavLink
-                  to="contact"
+                  to="/contact"
                   className={({ isActive }) =>
                     `hover:text-secandari relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:bg-secandari after:bottom-0 after:left-0 hover:after:w-full after:transition-width after:duration-200 ${
                       isActive ? "text-secandari" : ""

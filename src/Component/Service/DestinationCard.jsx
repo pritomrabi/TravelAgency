@@ -1,4 +1,6 @@
-const DestinationCard = ({ imgSrc, alt, title, link, listings }) => {
+import { Link } from "react-router-dom";
+
+const DestinationCard = ({ imgSrc, alt, title, listings }) => {
   return (
     <div>
       <div className=" shadow scale-95 hover:scale-100 duration-200 rounded-lg pb-5">
@@ -10,19 +12,19 @@ const DestinationCard = ({ imgSrc, alt, title, link, listings }) => {
             />
           </div>
           {/* Content Section */}
-          <div className="destination-content text-center">
+          <div className="text-center py-1">
             <h3 className="text-xl font-bold mb-2">
-              <a href={link} className="hover:text-blue-500">
+              <Link to="" className="text-xl text-primary font-Opensans font-semibold">
                 {title}
-              </a>
+              </Link >
             </h3>
-            <p className="text-gray-500 mb-4">{listings} Listings</p>
-            <a
-              href={link}
-              className="inline-block bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600"
+            <p className="text-primary text-base font-Popins font-medium mb-4">{listings} Listings</p>
+            <Link
+              to={""}
+              className="inline-block text-base font-NunitoFont font-medium border text-primary px-5 py-2.5 rounded-md "
             >
               View All
-            </a>
+            </Link>
           </div>
       </div>
     </div>

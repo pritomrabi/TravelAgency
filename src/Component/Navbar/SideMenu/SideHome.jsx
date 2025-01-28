@@ -39,18 +39,6 @@ const SideHome = () => {
             
             className="flex flex-col text-base font-semibold font-Raleway pb-5 "
           >
-            <li className=" py-2">
-              <NavLink
-                to="/option1"
-                className={({ isActive }) =>
-                  `hover:text-secandari relative after:content-[''] after:absolute after:w-0 after:h-[1px] after:bg-secandari after:bottom-0 after:left-0 hover:after:w-full after:transition-width after:duration-200 ${
-                    isActive ? "text-secandari" : ""
-                  }`
-                }
-              >
-                Travel Agency
-              </NavLink>
-            </li>
             <li className="py-2">
               <NavLink
                 to="/option1"

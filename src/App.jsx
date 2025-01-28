@@ -2,6 +2,7 @@ import { createBrowserRouter, createRoutesFromElements, Route, RouterProvider } 
 import Layout from "./Layout";
 import Home from "./Component/Home";
 import Service from "./Component/Service";
+import Contact from "./Component/contact";
 
 function App() {
   const router = createBrowserRouter(
@@ -9,7 +10,8 @@ function App() {
       // <Route>
         <Route path="/" element={< Layout/>}>
           <Route index element={<Home/>}></Route>
-          <Route path="service" element={<Service/>}></Route>
+          <Route path="/service" element={<Service/>}></Route>
+          <Route path="/contact" element={<Contact/>}></Route>
       </Route>
     )
   );

@@ -3,7 +3,6 @@ import { NavLink } from "react-router-dom";
 const Home = () => {
   // Array to store menu items for better scalability
   const menuItems = [
-    { label: "Travel Agency", path: "/travel-agency" },
     { label: "Winter Holidays", path: "/winter-holidays" },
     { label: "Exotic Destinations", path: "/exotic-destinations" },
     { label: "Summer Holidays", path: "/summer-holidays" },
