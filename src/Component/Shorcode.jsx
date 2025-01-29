@@ -4,7 +4,7 @@ const Shorcode = ({heading1,heading2}) => {
       <h3
         data-aos="fade-left"
         data-aos-duration="1000"
-        className="font-Montez font-normal 2xl:text-4xl xl:text-4xl lg:text-4xl md:text-3xl sm:text-3xl text-2xl text-primary text-center"
+        className="font-Montez font-normal 2xl:text-4xl xl:text-4xl lg:text-4xl md:text-3xl sm:text-3xl text-2xl text-secandari text-center"
       >
         {heading1}
       </h3>
