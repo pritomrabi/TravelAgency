@@ -13,12 +13,12 @@ const DestinationCard = ({ imgSrc, alt, title, listings }) => {
           </div>
           {/* Content Section */}
           <div className="text-center py-1">
-            <h3 className="text-xl font-bold mb-2">
-              <Link to="" className="text-xl text-primary font-Opensans font-semibold">
+            <h3 className="text-lg font-bold mb-1">
+              <Link to="" className="text-xl text-primary font-NunitoFont font-semibold">
                 {title}
               </Link >
             </h3>
-            <p className="text-primary text-base font-Popins font-medium mb-4">{listings} Listings</p>
+            <p className="text-primary text-base font-NunitoFont font-medium mb-2">{listings} Listings</p>
             <Link
               to={""}
               className="inline-block text-base font-NunitoFont font-medium border text-primary px-5 py-2.5 rounded-md "

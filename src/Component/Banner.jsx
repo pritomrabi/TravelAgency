@@ -4,7 +4,7 @@ import { MdChevronRight } from "react-icons/md";
 const Banner = ({ page, ImageUrl,heading }) => {
   return (
     <section
-      className={`relative w-full pt-20 sm:py-28 md:py-28 lg:py-32 xl:py-44 2xl:py-44 m-auto bg-no-repeat bg-cover `}
+      className={`relative w-full pt-20 sm:py-28 md:py-28 lg:py-32 xl:py-44 2xl:py-44 m-auto bg-no-repeat bg-cover`}
       style={{ backgroundImage: `url(${ImageUrl})` }}
     >
       <div className="absolute inset-0 bg-[rgba(0,0,0,0.39)] bg-opacity-75"></div>

@@ -176,7 +176,7 @@ const Footer = () => {
                   <img
                     src={item.src}
                     alt="Footer"
-                    className="w-24 h-24 rounded-md"
+                    className="w-24 h-24 rounded-md object-cover"
                   />
                   <div className="absolute top-0 right-0 flex justify-center items-center bg-[rgba(36,20,20,0.45)] w-24 h-24 rounded-md opacity-0 group-hover:opacity-100 duration-300 scale-0 group-hover:scale-100 shadow-md">
                     <BsInstagram className="font-normal text-base text-white" />

@@ -43,7 +43,7 @@ const Banner = () => {
   const slides = [
     {
       id: 1,
-      src:"homeBanner1.jpg",
+      src:"/homeBanner1.jpg",
       headline: "Get unforgettable pleasure with us",
       subtext: "Let's make your best trip with us",
     },

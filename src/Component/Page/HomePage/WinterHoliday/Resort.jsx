@@ -37,7 +37,9 @@ const Resort = () => {
                 className="w-full h-full "
               />
               <div className="absolute bottom-0 left-0 right-0 w-full h-full bg-[rgba(0,0,0,0.43)] bg-opacity-50 text-white p-4 text-center justify-center items-center m-auto">
-                <h3 className=" absolute text-4xl font-Montez font-semibold top-[40%] left-[30%]">{destination.title}</h3>
+                <h3 className=" justify-center  flex m-auto  text-4xl font-Montez font-semibold relative top-[40%]">
+                  {destination.title}
+                </h3>
               </div>
             </div>
           ))}

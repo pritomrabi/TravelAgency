@@ -199,7 +199,7 @@ const Gallery = () => {
             <img
               src={images[currentIndex].src}
               alt={images[currentIndex].alt}
-              className=" 2xl:h-[450px] xl:h-[450px] md:h-[400px] lg:h-[450px] sm:h-[380px] h-[300px] 2xl:w-[600px] xl:w-[600px] lg:w-[600px] md:w-[500px] sm:w-[480px]  w-[340px] cursor-pointer rounded-md"
+              className=" 2xl:h-[450px] xl:h-[450px] md:h-[400px] lg:h-[450px] sm:h-[380px] h-[300px] 2xl:w-[600px] xl:w-[600px] lg:w-[600px] md:w-[500px] sm:w-[480px]  w-[340px] cursor-pointer rounded-md object-cover"
             />
             <button
               className="absolute right-4 text-secandari text-2xl p-2"

@@ -90,7 +90,7 @@ const Categories = () => {
                 <img
                   src={slide.image}
                   alt={slide.alt}
-                  className=" 2xl:w-60 xl:w-56 lg:w-56 md:w-56 sm:w-56 w-56 2xl:h-48 xl:h-48 lg:h-40 h-40  rounded-t-md  duration-300 cursor-grab"
+                  className=" 2xl:w-60 xl:w-56 lg:w-56 md:w-56 sm:w-56 w-56 2xl:h-48 xl:h-48 lg:h-40 h-40  rounded-t-md  duration-300 cursor-grab object-cover"
                 />
                 <h4 className="justify-center flex font-Raleway font-semibold text-xl text-primary py-2">
                   {slide.headline}
